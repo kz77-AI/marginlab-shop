@@ -73,7 +73,7 @@ nav .l a.btn{color:#1a1240;min-height:44px;padding:0 18px;font-size:15px}
 .ph{padding:26px 0 70px;position:relative;overflow:hidden}
 .ph::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(55% 70% at 80% 30%,#4a22a8 0%,#24125f 45%,var(--bg) 78%)}
 .ph .w{display:grid;grid-template-columns:1fr 1.05fr;gap:46px;align-items:center}
-.ph h1{font-size:clamp(32px,4.4vw,54px);font-weight:900}
+.ph h1{font-size:clamp(30px,3.3vw,44px);font-weight:900}
 .ph .sub{font-size:20px;color:var(--mut);margin:16px 0 22px;max-width:42ch}
 .price{font-size:34px;font-weight:900;margin:0 0 18px}.price small{display:block;font-size:14px;color:var(--pink);font-weight:700}
 .cta{display:flex;gap:12px;flex-wrap:wrap}
@@ -175,6 +175,7 @@ nav .socs{border-left:1px solid var(--line);padding-left:14px}
 </div></footer>
 <div class="sticky"><a class="btn gold buy" href="https://www.etsy.com/listing/4647294088?utm_source=site&utm_medium=product_page&utm_campaign=nw">Get it for $6.39</a></div>
 <script>document.querySelectorAll('.so').forEach(a=>a.addEventListener('click',()=>{try{gtag('event','click_social',{network:a.dataset.net})}catch(e){}}))</script>
+<script>{const $=i=>document.getElementById(i),END=new Date('2027-01-08T23:59:00-05:00').getTime();const tick=()=>{let t=Math.max(0,END-Date.now());const d=Math.floor(t/864e5);t%=864e5;const h=Math.floor(t/36e5);t%=36e5;const m=Math.floor(t/6e4),s=Math.floor(t%6e4/1e3);$('cd-d').textContent=d+'d';$('cd-h').textContent=h+'h';$('cd-m').textContent=m+'m';$('cd-s').textContent=s+'s'};tick();setInterval(tick,1000)}</script>
 <script>document.querySelectorAll('.buy').forEach(a=>a.addEventListener('click',()=>{try{gtag('event','click_etsy',{item:'nw',page:'product'})}catch(e){}}))</script>
 </body>
 </html>
