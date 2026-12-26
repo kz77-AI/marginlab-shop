@@ -1,0 +1,346 @@
+MarginLab - 100 AI Prompts for Etsy & Amazon Sellers
+Copy a prompt, replace the [BRACKETS] with your details, paste into ChatGPT, Claude or Gemini.
+Always check AI answers before you use them (fees, prices and rules change).
+
+============================================================
+CHAPTER 01: PRODUCT RESEARCH AND IDEAS
+============================================================
+
+#001 Niche idea finder
+Act as an e-commerce product researcher. I sell [PRODUCT TYPE] on [Etsy / Amazon]. My buyers are [WHO THEY ARE]. Give me 15 niche product ideas that fit this audience. For each one give: the idea, who buys it, why they buy it, a likely price range, and one risk. Put it in a table.
+
+#002 Keyword to product
+These are search phrases with buyer interest in my niche: [LIST]. Suggest one product idea for each phrase that I could realistically make or source, and say which ones fit together as a product line.
+
+#003 Gift angle generator
+List 20 gift occasions and recipient types for [PRODUCT]. For each, write the exact phrase a shopper would type into search (for example 'gift for new nurse'). Mark the 5 with the least obvious competition.
+
+#004 Customer problem map
+My product is [PRODUCT]. List the 10 most common problems or frustrations my buyers have before they buy, in their own words. Then tell me which 3 problems my listing should answer first, and why.
+
+#005 Review mining
+Here are reviews from competing products: [PASTE 10 TO 30 REVIEWS]. Group them into: what buyers love, what they complain about, and what they wish existed. Then give me 5 product improvements I can use to stand out.
+
+#006 Bundle builder
+I sell these items: [LIST ITEMS AND PRICES]. Suggest 5 bundles that make sense for a buyer. For each bundle give a name, what is inside, a bundle price, and the reason a buyer would pick the bundle over single items.
+
+#007 Seasonal calendar
+Build a 12-month selling calendar for [PRODUCT CATEGORY] in [COUNTRY]. For each month list the events, holidays and buying moments, and when I should list or restock (usually 6 to 8 weeks earlier).
+
+#008 Validate before you buy
+I am thinking about selling [PRODUCT] at [PRICE]. Ask me 10 questions that will show if this is a good idea (demand, competition, costs, shipping, returns, rules). After I answer, give me a go / careful / no-go verdict with reasons.
+
+#009 Variation ideas
+My best seller is [PRODUCT]. Suggest 12 variations (size, color, theme, personalization, pack size) that could sell to new buyers without creating a whole new product.
+
+#010 Trend to product
+This trend is getting attention: [TREND]. Suggest 8 products a small seller on [PLATFORM] could make or source to fit it, and say how long each idea is likely to last (short fad or steady demand).
+
+#011 Competitor gap check
+Here are the titles and prices of the top 10 listings for [SEARCH TERM]: [PASTE]. What is missing from this list? Give me 5 gaps (price point, style, audience, feature) I could fill.
+
+============================================================
+CHAPTER 02: ETSY LISTINGS AND SEO
+============================================================
+
+#012 Etsy title
+Write 5 Etsy titles for [PRODUCT]. Rules: put the main keyword first, keep it under 140 characters, write for a human not a robot, no keyword repetition, no ALL CAPS. Main keyword: [KEYWORD]. Other details: [MATERIAL, SIZE, STYLE, OCCASION].
+
+#013 13 Etsy tags
+Give me 13 Etsy tags for [PRODUCT]. Each tag must be 20 characters or less. Use multi-word phrases buyers actually search. Do not repeat words already in this title: [TITLE]. Show the character count next to each tag.
+
+#014 Etsy description
+Write an Etsy description for [PRODUCT]. Start with 2 sentences a buyer reads in the preview that say what it is and who it is for. Then: what is included, sizes or specs, how to use it, shipping or delivery, and a short FAQ. Plain friendly language, short lines, no hype words.
+
+#015 Digital download description
+Write a listing description for a digital download: [PRODUCT]. Make it clear that nothing ships, what file types are included, what software is needed, how to access it after purchase, and what the buyer can and cannot do with it.
+
+#016 Keyword list
+I sell [PRODUCT]. Give me 40 search phrases a buyer might type, grouped into: exact product words, problem words, gift words, and style words. Mark the long phrases (3 words or more) that are likely easier to rank for.
+
+#017 Rewrite for clarity
+Rewrite this listing text so it is easier to read on a phone: [PASTE]. Shorter sentences, short paragraphs, keep every important detail, remove filler.
+
+#018 Listing photo plan
+Plan 10 listing photos for [PRODUCT]. For each photo say what it shows, the text overlay (5 words max) and why it helps a buyer decide. Photo 1 must work as a small thumbnail in search.
+
+#019 About section
+Write the About section for my Etsy shop [SHOP NAME]. I sell [WHAT]. The story: [YOUR STORY IN A FEW LINES]. Keep it warm and real, 150 words, and end with what a buyer can expect from me.
+
+#020 Shop announcement
+Write 3 options for my Etsy shop announcement. Mention [CURRENT SALE OR NEWS]. Each under 300 characters.
+
+#021 Listing audit
+Here is my listing. Title: [TITLE]. Tags: [TAGS]. First lines of description: [TEXT]. Price: [PRICE]. Audit it like an Etsy SEO expert: what is weak, what is missing, and the 5 changes with the biggest impact, in order.
+
+#022 Personalization instructions
+Write the personalization box instructions for [PRODUCT]. Tell the buyer exactly what to type, in what format, with one example. Keep it under 250 characters so it fits the Etsy box.
+
+#023 Alt text for photos
+Write alt text for these 5 listing photos of [PRODUCT]: [DESCRIBE EACH PHOTO]. Each under 250 characters, descriptive and natural, with the main keyword used once in the first photo only.
+
+============================================================
+CHAPTER 03: AMAZON LISTINGS
+============================================================
+
+#024 Amazon title
+Write an Amazon product title for [PRODUCT] by [BRAND]. Follow this order: brand, product type, key feature, size or quantity, color or variant. Under 200 characters, no promotional words like best or sale.
+
+#025 Five bullet points
+Write 5 Amazon bullet points for [PRODUCT]. Each starts with a short benefit in caps (3 to 4 words), then explains it in one or two sentences. Cover: main benefit, quality or material, size or fit, use cases, and what is in the box. Key features: [LIST].
+
+#026 Backend search terms
+Give me Amazon backend search terms for [PRODUCT] under 249 bytes. No words already in my title or bullets: [PASTE]. No brand names, no commas, no repeats. Include synonyms, common misspellings and other-language terms buyers use.
+
+#027 Product description
+Write an Amazon product description for [PRODUCT] in short paragraphs. Focus on how it fits into the buyer's day, answer the top 3 objections ([LIST OBJECTIONS]), and stay within Amazon style rules (no claims I cannot prove, no contact info).
+
+#028 Customer questions
+List 15 questions buyers are likely to ask about [PRODUCT] before buying. Write a short clear answer for each that I can use in my listing or Q&A.
+
+#029 Competitor listing breakdown
+Here is a competitor's title and bullets: [PASTE]. Tell me what they do well, what they leave out, and how I should position my listing differently.
+
+#030 A+ content outline
+Outline an A+ Content page for [PRODUCT] with 5 modules. For each module give the headline, the image idea and 2 to 3 lines of copy.
+
+#031 Variation naming
+I have these variations of [PRODUCT]: [LIST]. Suggest clear, consistent names for each so buyers can tell them apart at a glance.
+
+#032 Main image brief
+Write a brief for a photographer or designer for the main Amazon image of [PRODUCT]. Include angle, lighting, what must be visible, and what Amazon rules require (white background, product fills most of the frame).
+
+#033 Bundle listing
+I want to sell [ITEM A] and [ITEM B] as a bundle on Amazon. Write a title, 5 bullets and a short description that make the bundle value clear.
+
+============================================================
+CHAPTER 04: PRICING AND PROFIT
+============================================================
+
+#034 Price from costs
+Help me price [PRODUCT]. Costs: materials [X], packaging [X], shipping [X], my time [MINUTES] at [HOURLY RATE], platform fees about [PERCENT], ads about [PERCENT]. I want a profit margin of [PERCENT]. Show the math step by step and give me a final price, rounded to a normal-looking price.
+
+#035 Fee breakdown
+I sell on [PLATFORM]. An item sells for [PRICE] with [SHIPPING CHARGED]. Walk me through every fee usually taken on this sale (listing, transaction, payment processing, ads if used) and show what I keep. Tell me which numbers I should double check on the platform's own fee page.
+
+#036 Price test plan
+I sell [PRODUCT] at [PRICE] and get [X] sales a month. Design a simple 4-week price test: what prices to try, how long each runs, what to measure, and how to decide the winner.
+
+#037 Discount check
+If I run a [PERCENT] off sale on [PRODUCT] (price [PRICE], cost [COST]), how many more units do I need to sell to make the same profit? Show the math and tell me if the sale is worth it.
+
+#038 Free shipping math
+My item sells for [PRICE] and shipping costs me [COST]. Compare: charging shipping separately vs. free shipping built into the price. Show the new price and the profit per sale in both cases.
+
+#039 Wholesale price sheet
+I want to offer wholesale on [PRODUCT]. Retail price [PRICE], cost [COST]. Suggest wholesale price tiers, minimum order, and terms that keep my margin healthy.
+
+#040 Profit leak finder
+Here are my monthly numbers: revenue [X], cost of goods [X], fees [X], shipping [X], ads [X], refunds [X], software [X]. Find where money is leaking and give me the 3 fixes with the biggest effect.
+
+#041 Break-even
+My fixed monthly costs are [X]. Each sale makes me [PROFIT PER UNIT]. How many sales a month do I need to break even, and to earn [TARGET INCOME]? Show the math.
+
+#042 ROI on inventory
+I can buy [QUANTITY] units at [COST EACH] including shipping. Expected sale price [PRICE], fees about [PERCENT]. Calculate profit per unit, total profit and ROI. Then tell me how many units I can afford to have unsold before I lose money.
+
+#043 Premium version idea
+My product [PRODUCT] sells at [PRICE]. Suggest 5 ways to make a premium version I could sell for 30 to 60 percent more, and what it would cost me to add each.
+
+============================================================
+CHAPTER 05: CUSTOMER SERVICE MESSAGES
+============================================================
+
+#044 Order thank you
+Write a short thank-you message for a buyer who just ordered [PRODUCT]. Friendly, 3 to 4 sentences, mention when to expect it and how to reach me.
+
+#045 Shipping delay
+Write a message to a buyer whose order of [PRODUCT] is delayed by [DAYS] because of [REASON]. Apologize once, give the new date, and offer [WHAT YOU CAN OFFER].
+
+#046 Where is my order
+A buyer asks where their order is. Tracking shows [STATUS]. Write a calm, helpful reply that explains what the tracking means and what happens next.
+
+#047 Damaged item
+A buyer says [PRODUCT] arrived damaged and sent a photo. Write a reply that apologizes, gives two options (replacement or refund) and makes it easy for them.
+
+#048 Refund request
+A buyer wants a refund for [PRODUCT] because [REASON]. My policy is [POLICY]. Write a fair, polite reply that follows my policy and keeps the door open.
+
+#049 Digital download help
+A buyer cannot find or open their digital download of [PRODUCT]. Write step-by-step help for Etsy (Purchases and reviews page) and a line about which apps open [FILE TYPE].
+
+#050 Custom order quote
+A buyer asks for a custom version of [PRODUCT]: [THEIR REQUEST]. Write a reply that confirms the details, gives a price of [PRICE] and a timeline of [TIME], and lists what I need from them.
+
+#051 Saying no nicely
+A buyer asks for [REQUEST I CANNOT DO]. Write a kind reply that says no and offers an alternative: [ALTERNATIVE].
+
+#052 Review follow-up
+Write a short message, sent a few days after delivery, that checks the buyer is happy with [PRODUCT] and invites them to message me if anything is wrong. Do not ask for a 5-star review or offer anything in exchange for a review.
+
+#053 Reply to a bad review
+Here is a negative review: [PASTE]. Write a short public reply that stays calm, shows other buyers I care, and does not argue. Under 80 words.
+
+#054 Thank a good review
+Write 5 short, varied public replies to positive reviews of [PRODUCT] so they do not all sound the same.
+
+#055 Repeat buyer message
+Write a message to a returning buyer thanking them for coming back, mentioning their past order of [PRODUCT].
+
+============================================================
+CHAPTER 06: SOCIAL MEDIA AND CONTENT
+============================================================
+
+#056 30 post ideas
+Give me 30 social post ideas for my shop that sells [PRODUCT] to [AUDIENCE]. Mix: tips, behind the scenes, product spotlights, customer questions, and fun posts. One line each.
+
+#057 Short video script
+Write a 20-second vertical video script about [PRODUCT OR TIP]. Format: a hook in the first 2 seconds, 3 quick points, and a call to action to [ACTION]. Add on-screen text for each line.
+
+#058 Hooks
+Write 15 opening lines for short videos about [TOPIC] that make a [AUDIENCE] stop scrolling. Mix questions, surprising numbers and common mistakes.
+
+#059 Instagram caption
+Write an Instagram caption for a photo of [PRODUCT]. Start with a hook line, add 2 to 3 short lines of value, end with a clear call to action, then 10 relevant hashtags.
+
+#060 Pinterest pin copy
+Write 5 Pinterest pin titles (under 100 characters) and descriptions (under 300 characters) for [PRODUCT]. Use search words people type on Pinterest, and end each description with a reason to click.
+
+#061 TikTok caption and tags
+Write 3 TikTok captions for a video about [TOPIC], each under 150 characters, plus 5 hashtags that fit the niche, not just generic ones.
+
+#062 Behind the scenes story
+Turn this into a short behind-the-scenes post: [WHAT YOU DID TODAY IN THE SHOP]. Make it personal and real, about 80 words.
+
+#063 Carousel post
+Plan a 7-slide carousel that teaches [TOPIC] to [AUDIENCE]. Slide 1 is the hook, slides 2 to 6 are one tip each, slide 7 is the call to action. Give the text for each slide (under 25 words).
+
+#064 Repurpose one idea
+Take this one idea: [IDEA]. Turn it into: a short video script, an Instagram caption, a Pinterest description, a Facebook post and an email subject line.
+
+#065 Weekly content plan
+Make a 7-day posting plan for [PLATFORMS] for my shop selling [PRODUCT]. One post per day, with the format, topic and call to action.
+
+#066 Comment replies
+Write 10 friendly replies to common comments on my posts, like 'how much?', 'do you ship to [COUNTRY]?' and 'where can I buy this?'. Point people to my shop without sounding pushy.
+
+============================================================
+CHAPTER 07: EMAIL MARKETING
+============================================================
+
+#067 Welcome email
+Write a welcome email for new subscribers to my shop [SHOP NAME] that sells [PRODUCT]. Thank them, say what they will get from my emails, give one useful tip, and link to [LINK]. Under 150 words.
+
+#068 3-email welcome series
+Write a 3-email welcome series for [SHOP]. Email 1: welcome and quick win. Email 2: my story and best sellers. Email 3: a reason to buy now. Give subject lines and body text.
+
+#069 Subject lines
+Write 20 email subject lines for [EMAIL TOPIC]. Under 45 characters, no spam words, a mix of curiosity, benefit and urgency.
+
+#070 Product launch email
+Write an email announcing my new product [PRODUCT]. What it is, who it is for, one main benefit, the price, and a button text.
+
+#071 Sale email
+Write an email for my [SALE NAME] sale: [DETAILS]. Clear dates, clear discount, one call to action, no pressure language.
+
+#072 Win-back email
+Write an email to past buyers who have not bought in [MONTHS] months. Friendly, show what is new, and give a small reason to come back.
+
+#073 Abandoned interest email
+Write a short email for people who clicked [PRODUCT] in my last email but did not buy. Answer the most likely question they had ([QUESTION]) and give one more reason to buy.
+
+#074 Newsletter from one tip
+Turn this tip into a short newsletter email for my buyers: [TIP]. Hook, the tip in 3 steps, a related product of mine [PRODUCT], and a soft call to action. Under 200 words.
+
+#075 Lead magnet idea
+Suggest 8 free lead magnets (checklist, guide, mini template) that would attract buyers of [PRODUCT]. For each, the title and what is inside.
+
+============================================================
+CHAPTER 08: ADS AND PROMOTION
+============================================================
+
+#076 Etsy Ads plan
+I want to test Etsy Ads with [DAILY BUDGET] a day on [NUMBER] listings. Help me choose which listings to promote, how long to run the test, what numbers to watch (views, clicks, orders, spend) and when to stop.
+
+#077 Amazon PPC keywords
+List 50 keyword ideas for an Amazon Sponsored Products campaign for [PRODUCT]. Group them into exact match candidates, phrase match and broad discovery. Mark which ones look most likely to convert.
+
+#078 Negative keywords
+My Amazon ads for [PRODUCT] get clicks from these searches that do not convert: [PASTE SEARCH TERMS]. Which should I add as negative keywords, and what other negative keywords should I add now?
+
+#079 ACoS check
+My ad numbers: spend [X], sales from ads [X], my profit margin before ads [PERCENT]. Calculate my ACoS and my break-even ACoS, and tell me if the campaign is making or losing money.
+
+#080 Ad copy
+Write 5 short ad headlines and 5 short ad texts for [PRODUCT] for [PLATFORM]. Focus on one clear benefit each. Stay within the platform's length limits.
+
+#081 Which listing to promote
+Here are my listings with views, favorites, orders and profit per sale: [PASTE]. Which 3 should get ad money first, and why? Which should not be advertised until the listing is fixed?
+
+#082 Ad results review
+Here are my ad results for the last [DAYS] days: [PASTE]. In plain language: what worked, what wasted money, and what to change this week.
+
+#083 Promo calendar
+Make a promotions plan for the next 3 months for my shop selling [PRODUCT]: which sales, which dates, what discount, and how I will tell people (email, social, ads).
+
+============================================================
+CHAPTER 09: OPERATIONS AND SUPPLIERS
+============================================================
+
+#084 Supplier inquiry email
+Write a professional first email to a supplier of [PRODUCT TYPE] from my business [BUSINESS NAME], an online retailer. Ask about wholesale pricing, minimum order, lead time, and how to open an account. Short and clear.
+
+#085 Supplier follow-up
+Write a polite follow-up to a supplier who has not replied in [DAYS] days to my inquiry about [TOPIC].
+
+#086 Price negotiation
+Write an email asking a supplier for a better price on [PRODUCT]. Current price [X], my order size [X], what I can offer ([LARGER ORDER / FASTER PAYMENT / LONGER RELATIONSHIP]).
+
+#087 Packing checklist
+Make a packing and shipping checklist for [PRODUCT] so nothing gets missed or damaged. Include quality check, packing, labels and the message to the buyer.
+
+#088 Weekly routine
+Build a weekly routine for a one-person shop selling [PRODUCT] on [PLATFORMS], working [HOURS] hours a week. Split it into making or sourcing, listing, marketing, customer service and bookkeeping.
+
+#089 Shop policies
+Write clear shop policies for [SHOP] selling [PRODUCT]: processing time, shipping, returns, exchanges, damaged items and custom orders. Plain language. I will check them against the platform's own rules.
+
+#090 Inventory reorder point
+I sell about [UNITS PER WEEK] of [PRODUCT]. My supplier takes [DAYS] days to deliver. I want a safety stock of [DAYS] days. Calculate my reorder point and how much to order each time.
+
+#091 Supplier comparison
+Compare these suppliers for [PRODUCT]: [SUPPLIER, PRICE, MINIMUM ORDER, LEAD TIME, SHIPPING, REVIEWS for each]. Score them, show the landed cost per unit for each, and tell me which to test first.
+
+#092 Process to SOP
+Turn this messy description of how I do [TASK] into a clear step-by-step SOP that someone else could follow: [DESCRIBE THE TASK].
+
+============================================================
+CHAPTER 10: ANALYSIS AND GROWTH
+============================================================
+
+#093 Monthly review
+Here are my numbers for [MONTH]: visits [X], orders [X], revenue [X], profit [X], ad spend [X], top 3 products [LIST]. Compare with last month: [NUMBERS]. Tell me what changed, why it might have changed, and 3 actions for next month.
+
+#094 Conversion check
+My listing [PRODUCT] gets [VIEWS] views and [ORDERS] orders a month. Is that conversion rate weak, normal or strong for [PLATFORM]? List the 7 most likely reasons buyers leave, and how I can check each one.
+
+#095 Best seller analysis
+These are my products with sales and profit: [PASTE TABLE]. Which products should I push, which should I fix, and which should I drop? Explain each decision.
+
+#096 Goal plan
+I want to reach [MONTHLY PROFIT GOAL] a month in [MONTHS] months. I now make [CURRENT]. Work backwards: how many orders, at what profit each, from how much traffic. Then give me a weekly action plan.
+
+#097 Customer persona
+Based on these buyer details and messages: [PASTE], describe my 2 main buyer types: who they are, why they buy, what they worry about, and the words they use.
+
+#098 SWOT
+Do a short SWOT for my shop: [SHOP DESCRIPTION, PRODUCTS, PRICES, CHANNELS]. Then give me the single most important thing to do this month.
+
+#099 New channel check
+I sell [PRODUCT] on [CURRENT PLATFORM]. Compare [OTHER PLATFORM 1], [OTHER PLATFORM 2] and my own website for my next channel: fees, audience fit, effort, and risk. Give me a recommendation. Tell me which fees I should verify on each site.
+
+#100 Explain my spreadsheet
+Here is data from my spreadsheet: [PASTE]. Explain in plain language what it says about my business and what I should look at more closely.
+
+More seller templates: search MarginLabTemplates on Etsy.
+For personal use by the buyer. Please do not resell or share.
