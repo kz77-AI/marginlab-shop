@@ -1,3 +1,4 @@
 User-agent: *
+Disallow: /social/
 Allow: /
 Sitemap: https://shop.kzcommercellc.com/sitemap.xml
