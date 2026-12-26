@@ -27,6 +27,8 @@ section{padding:88px 0}
 .strike{text-decoration:line-through;color:var(--mut);font-weight:500;font-size:.8em;margin-left:6px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-RRVCM402N1"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-RRVCM402N1');</script>
 </head>
 <body>
 
@@ -285,6 +287,9 @@ const sale=p=>(Math.floor(p*80)/100).toFixed(2);
 
 /* intro video: tap for sound restarts from the top */
 const iv=$('intro'),sb=$('snd');sb.addEventListener('click',()=>{iv.muted=false;iv.loop=false;iv.currentTime=0;iv.controls=true;iv.play();sb.hidden=true});
+/* track clicks to Etsy */
+document.addEventListener('click',e=>{const a=e.target.closest('a[href*="etsy.com"]');if(a&&window.gtag)gtag('event','click_etsy',{link_url:a.href})});
+iv.addEventListener('play',()=>{if(!iv.muted&&window.gtag)gtag('event','intro_sound_play')});
 /* stars */
 const sky=$('sky');sky.innerHTML=Array.from({length:70},()=>`<i style="left:${Math.random()*100}%;top:${Math.random()*100}%;animation-delay:${(Math.random()*3).toFixed(2)}s"></i>`).join('');
 
@@ -352,7 +357,7 @@ if(!fn||!/^\S+@\S+\.\S+$/.test(em)){m.textContent='Please enter your first name 
 if(!$('ok').checked){m.textContent='Please tick the box so we can email you the checklist.';return}
 const data=new URLSearchParams({'entry.1080674078':fn,'entry.873552222':em,'entry.706969077':OK,'entry.2095920769':src});
 m.textContent='Sending...';
-try{await fetch(FORM+'formResponse',{method:'POST',mode:'no-cors',body:data});e.target.reset();m.textContent='Done! Check your inbox in a minute for the checklist.'}
+try{await fetch(FORM+'formResponse',{method:'POST',mode:'no-cors',body:data});e.target.reset();m.textContent='Done! Check your inbox in a minute for the checklist.';if(window.gtag)gtag('event','generate_lead',{source:src})}
 catch(err){m.innerHTML='Almost there: <a href="'+FORM+'viewform?usp=pp_url&'+data.toString()+'">finish signing up here</a>.'}});
 }
 </script>
