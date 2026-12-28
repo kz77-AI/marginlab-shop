@@ -329,11 +329,11 @@ tick();setInterval(tick,1000);
 
 /* demo tabs */
 const D=[
-['hh','Household Money Autopilot 2027',14.99,'4647318545',['Paste your bank transactions. Every line sorts into its category by itself.','See budget vs spent for each category, with charts that update instantly.','Bills, due dates and savings goals in one place.'],'https://youtu.be/66CnAaj27n4'],
-['ea','Etsy Shop Profit Autopilot',14.99,'4647595733',['Paste the Orders CSV you download from Etsy, exactly as it is.','See the real profit on every order after every Etsy fee.','Spot orders that lost money and products that need a new price.'],''],
-['rk','ATS Resume Kit + Match Checker',13.99,'4647332821',['3 Word resumes and 3 cover letters built to pass applicant tracking systems.','Paste a job ad and your resume to get a match score and missing keywords.','Track every application with automatic follow-up dates.'],''],
-['lr','Landlord Rental Autopilot 2027',16.99,'4647712518',['Paste your bank lines. Rent and expenses sort by property and Schedule E line.','Rent roll with late fees and grace days.','Profit per property and year totals ready for tax time.'],''],
-['ml','Meal Plan and Grocery List',9.99,'4647713778',['Pick your meals for the week.','The shopping list builds itself, scaled to how many people you feed.','See the cost of the week against your grocery budget.'],''],
+['hh','Household Money Autopilot 2027',6.24,'4647318545',['Paste your bank transactions. Every line sorts into its category by itself.','See budget vs spent for each category, with charts that update instantly.','Bills, due dates and savings goals in one place.'],'https://youtu.be/66CnAaj27n4'],
+['ea','Etsy Shop Profit Autopilot',4.37,'4647595733',['Paste the Orders CSV you download from Etsy, exactly as it is.','See the real profit on every order after every Etsy fee.','Spot orders that lost money and products that need a new price.'],''],
+['rk','ATS Resume Kit + Match Checker',5.62,'4647332821',['3 Word resumes and 3 cover letters built to pass applicant tracking systems.','Paste a job ad and your resume to get a match score and missing keywords.','Track every application with automatic follow-up dates.'],''],
+['lr','Landlord Rental Autopilot 2027',9.37,'4647712518',['Paste your bank lines. Rent and expenses sort by property and Schedule E line.','Rent roll with late fees and grace days.','Profit per property and year totals ready for tax time.'],''],
+['ml','Meal Plan and Grocery List',5.62,'4647713778',['Pick your meals for the week.','The shopping list builds itself, scaled to how many people you feed.','See the cost of the week against your grocery budget.'],''],
 ['db','Debt Payoff Planner',0,'4646897364',['List your debts once.','Compare snowball and avalanche and see your debt-free date.','Watch the balances shrink month by month.'],'https://youtu.be/k3oBG4tLsrU']];
 let cur=0;
 const draw=()=>{const [img,name,p,id,pts,tut]=D[cur];
@@ -344,37 +344,37 @@ draw();
 
 /* products */
 const P=[
-["hh","Household Money Autopilot 2027","Paste your bank lines. Budget, bills and goals update by themselves.",14.99,"4647318545","Home and money","household-budget-spreadsheet"],
-["bp","Budget Planner 2027","A monthly budget and expense tracker that shows where it all went.",7.99,"4646836186","Home and money","monthly-budget-spreadsheet"],
-["db","Debt Payoff Planner","Snowball or avalanche, with your debt-free date.",7.99,"4646897364","Home and money","debt-payoff-spreadsheet"],
+["hh","Household Money Autopilot 2027","Paste your bank lines. Budget, bills and goals update by themselves.",6.24,"4647318545","Home and money","household-budget-spreadsheet"],
+["bp","Budget Planner 2027","A monthly budget and expense tracker that shows where it all went.",3.74,"4646836186","Home and money","monthly-budget-spreadsheet"],
+["db","Debt Payoff Planner","Snowball or avalanche, with your debt-free date.",4.99,"4646897364","Home and money","debt-payoff-spreadsheet"],
 ["bt","Bill Tracker 2027","Every bill in one list. Tick it off, see what is due and late.",2.99,"4649005401","Home and money","bill-tracker-spreadsheet"],
-["sv","Savings Challenge Tracker 2027","100 envelope and cash stuffing challenges that fill as you save.",5.99,"4646940191","Home and money","savings-challenge-tracker"],
-["nw","Net Worth Tracker 2027","Assets, debts and milestones in a few minutes a month.",7.99,"4647294088","Home and money","net-worth-tracker-spreadsheet"],
-["ml","Meal Plan and Grocery List","Pick meals. The list, cost and budget build themselves.",9.99,"4647713778","Home and money","meal-planner-grocery-list-spreadsheet"],
-["hm","Home Maintenance and Warranty","Every task, service and warranty with the next due date.",8.99,"4647732249","Home and money","home-maintenance-checklist-spreadsheet"],
-["ln","Mortgage and Loan Payoff Planner","See what an extra payment saves in interest and years.",8.99,"4647739714","Home and money","mortgage-payoff-calculator-spreadsheet"],
-["wd","Wedding Budget Planner","Budget, guest list and vendors in one calm place.",8.99,"4646939280","Home and money","wedding-budget-spreadsheet"],
-["ea","Etsy Shop Profit Autopilot","Real profit on every Etsy order after every fee.",14.99,"4647595733","Etsy and handmade","etsy-profit-tracker-spreadsheet"],
-["eb","Etsy Shop Bookkeeping","Sales, fees and monthly profit for your Etsy shop.",9.99,"4645404874","Etsy and handmade","etsy-seller-bookkeeping-spreadsheet"],
-["hp","Handmade Pricing Calculator","Price from your real costs, time and fees.",9.99,"4645404328","Etsy and handmade","handmade-pricing-calculator"],
-["mk","Maker Inventory and COGS Tracker","Supplies, recipes, batches and true cost per product.",8.99,"4647065044","Etsy and handmade","handmade-inventory-cogs-spreadsheet"],
-["mp","Multi-Platform Seller Profit Calculator","Compare profit after fees across four platforms.",9.99,"4645407849","Online sellers","seller-profit-calculator-spreadsheet"],
-["ws","Amazon Wholesale Sourcing Tracker","Paste a supplier price list. See ROI per item.",19.99,"4645400614","Online sellers","amazon-wholesale-sourcing-spreadsheet"],
-["fb","Amazon FBA Restock Planner","Know what to reorder, how much and when.",14.99,"4645409337","Online sellers","amazon-fba-restock-planner"],
-["pp","Amazon PPC Ads Tracker","See which ads make money and which burn it.",14.99,"4645409973","Online sellers","amazon-ppc-acos-calculator"],
-["lc","Import Landed Cost Calculator","True cost per unit once it is on your shelf.",14.99,"4647738426","Online sellers","import-landed-cost-calculator"],
-["ri","Reseller Inventory and Profit Tracker","Every item from purchase to profit.",12.99,"4645410581","Resellers","reseller-inventory-spreadsheet"],
-["au","Lot Max Bid Calculator","Know your max bid before you bid.",7.99,"4645403246","Resellers","max-bid-calculator-reseller"],
-["rm","Mileage and Expense Log","Every trip and expense, ready for tax time.",7.99,"4645411675","Resellers","mileage-expense-log-spreadsheet"],
-["lr","Landlord Rental Autopilot 2027","Rent roll and Schedule E sorted by property.",16.99,"4647712518","Small business","landlord-rental-property-spreadsheet"],
-["ct","Contractor Estimate and Job Costing","Clear quotes, then the real profit on every job.",19.99,"4647737660","Small business","contractor-estimate-job-costing-spreadsheet"],
-["pr","Employee Timesheet and Payroll","Hours, overtime and pay stubs for a small team.",12.99,"4647739082","Small business","employee-timesheet-payroll-calculator"],
-["fl","Freelancer Income and Invoice Tracker","Income, invoices and the tax to set aside.",8.99,"4647033166","Small business","freelancer-income-invoice-tracker"],
-["tx","Tax Prep Organizer 2026","Deductions, Schedule C and mileage, ready for tax time.",8.99,"4647158262","Small business","self-employed-tax-deduction-tracker"],
-["cf","12-Month Cash Flow Forecast","See the months that run short before they come.",9.99,"4645413735","Small business","cash-flow-forecast-spreadsheet"],
-["pl","Small Business Profit and Loss","Monthly P&L and expenses on one page.",9.99,"4645405422","Small business","small-business-profit-and-loss-spreadsheet"],
-["rk","ATS Resume Kit + Match Checker","Resumes, cover letters and a keyword match score.",13.99,"4647332821","Career","ats-resume-template-keyword-checker"],
-["rn","Nurse Resume Kit","RN resumes with a nursing keyword checker.",13.99,"4647338790","Career","nurse-resume-template"]];
+["sv","Savings Challenge Tracker 2027","100 envelope and cash stuffing challenges that fill as you save.",3.74,"4646940191","Home and money","savings-challenge-tracker"],
+["nw","Net Worth Tracker 2027","Assets, debts and milestones in a few minutes a month.",4.37,"4647294088","Home and money","net-worth-tracker-spreadsheet"],
+["ml","Meal Plan and Grocery List","Pick meals. The list, cost and budget build themselves.",5.62,"4647713778","Home and money","meal-planner-grocery-list-spreadsheet"],
+["hm","Home Maintenance and Warranty","Every task, service and warranty with the next due date.",6.24,"4647732249","Home and money","home-maintenance-checklist-spreadsheet"],
+["ln","Mortgage and Loan Payoff Planner","See what an extra payment saves in interest and years.",4.99,"4647739714","Home and money","mortgage-payoff-calculator-spreadsheet"],
+["wd","Wedding Budget Planner","Budget, guest list and vendors in one calm place.",6.24,"4646939280","Home and money","wedding-budget-spreadsheet"],
+["ea","Etsy Shop Profit Autopilot","Real profit on every Etsy order after every fee.",4.37,"4647595733","Etsy and handmade","etsy-profit-tracker-spreadsheet"],
+["eb","Etsy Shop Bookkeeping","Sales, fees and monthly profit for your Etsy shop.",6.87,"4645404874","Etsy and handmade","etsy-seller-bookkeeping-spreadsheet"],
+["hp","Handmade Pricing Calculator","Price from your real costs, time and fees.",3.74,"4645404328","Etsy and handmade","handmade-pricing-calculator"],
+["mk","Maker Inventory and COGS Tracker","Supplies, recipes, batches and true cost per product.",8.74,"4647065044","Etsy and handmade","handmade-inventory-cogs-spreadsheet"],
+["mp","Multi-Platform Seller Profit Calculator","Compare profit after fees across four platforms.",4.99,"4645407849","Online sellers","seller-profit-calculator-spreadsheet"],
+["ws","Amazon Wholesale Sourcing Tracker","Paste a supplier price list. See ROI per item.",6.87,"4645400614","Online sellers","amazon-wholesale-sourcing-spreadsheet"],
+["fb","Amazon FBA Restock Planner","Know what to reorder, how much and when.",6.87,"4645409337","Online sellers","amazon-fba-restock-planner"],
+["pp","Amazon PPC Ads Tracker","See which ads make money and which burn it.",6.87,"4645409973","Online sellers","amazon-ppc-acos-calculator"],
+["lc","Import Landed Cost Calculator","True cost per unit once it is on your shelf.",5.62,"4647738426","Online sellers","import-landed-cost-calculator"],
+["ri","Reseller Inventory and Profit Tracker","Every item from purchase to profit.",8.74,"4645410581","Resellers","reseller-inventory-spreadsheet"],
+["au","Lot Max Bid Calculator","Know your max bid before you bid.",4.99,"4645403246","Resellers","max-bid-calculator-reseller"],
+["rm","Mileage and Expense Log","Every trip and expense, ready for tax time.",4.37,"4645411675","Resellers","mileage-expense-log-spreadsheet"],
+["lr","Landlord Rental Autopilot 2027","Rent roll and Schedule E sorted by property.",9.37,"4647712518","Small business","landlord-rental-property-spreadsheet"],
+["ct","Contractor Estimate and Job Costing","Clear quotes, then the real profit on every job.",8.74,"4647737660","Small business","contractor-estimate-job-costing-spreadsheet"],
+["pr","Employee Timesheet and Payroll","Hours, overtime and pay stubs for a small team.",5.62,"4647739082","Small business","employee-timesheet-payroll-calculator"],
+["fl","Freelancer Income and Invoice Tracker","Income, invoices and the tax to set aside.",6.87,"4647033166","Small business","freelancer-income-invoice-tracker"],
+["tx","Tax Prep Organizer 2026","Deductions, Schedule C and mileage, ready for tax time.",7.49,"4647158262","Small business","self-employed-tax-deduction-tracker"],
+["cf","12-Month Cash Flow Forecast","See the months that run short before they come.",9.37,"4645413735","Small business","cash-flow-forecast-spreadsheet"],
+["pl","Small Business Profit and Loss","Monthly P&L and expenses on one page.",6.87,"4645405422","Small business","small-business-profit-and-loss-spreadsheet"],
+["rk","ATS Resume Kit + Match Checker","Resumes, cover letters and a keyword match score.",5.62,"4647332821","Career","ats-resume-template-keyword-checker"],
+["rn","Nurse Resume Kit","RN resumes with a nursing keyword checker.",4.37,"4647338790","Career","nurse-resume-template"]];
 const C=['All','Home and money','Etsy and handmade','Online sellers','Resellers','Small business','Career'];let cat='All';
 const grid=()=>{$('filters').innerHTML=C.map(c=>`<button aria-pressed="${c===cat}" data-c="${c}">${c}</button>`).join('');
 $('grid').innerHTML=P.filter(x=>cat==='All'||x[5]===cat).map(([img,n,t,p,id,c,sl])=>`<article class="card"><a href="p/${sl}/"><img src="img/${img}.jpg" alt="${n} preview" loading="lazy"></a><div class="b"><h3><a href="p/${sl}/" style="text-decoration:none">${n}</a></h3><p>${t}</p><div class="f"><span class="p">${p?'$'+sale(p)+`<span class="strike">$${p}</span>`:''}<small>20% off until Jan 8</small><a href="p/${sl}/" style="font-size:14px;color:var(--mut);font-weight:600">Details</a></span><a class="btn gold" href="${L+id}">Buy on Etsy</a></div></div></article>`).join('')};
@@ -404,5 +404,6 @@ catch(err){m.innerHTML='Almost there: <a href="'+FORM+'viewform?usp=pp_url&'+dat
 }
 </script>
 <script>document.querySelectorAll('.so').forEach(a=>a.addEventListener('click',()=>{try{gtag('event','click_social',{network:a.dataset.net})}catch(e){}}))</script>
+<script src="/js/exit.js" defer></script>
 </body>
 </html>
