@@ -73,7 +73,7 @@ nav .l a.btn{color:#1a1240;min-height:44px;padding:0 18px;font-size:15px}
 </nav></div>
 
 <style>
-.hero{position:relative;padding:30px 0 90px;overflow:hidden}
+.hero{position:relative;padding:30px 0 90px;overflow:hidden}@media(max-width:700px){.hero{padding:10px 0 40px}}
 .sky{position:absolute;inset:0;z-index:-1;background:radial-gradient(60% 70% at 78% 35%,#4a22a8 0%,#24125f 40%,var(--bg) 75%)}
 .sky i{position:absolute;width:3px;height:3px;border-radius:50%;background:#fff;opacity:.7;animation:tw 3s ease-in-out infinite}
 .sky i:nth-child(3n){background:var(--gold);width:4px;height:4px}
@@ -294,7 +294,7 @@ nav .socs{border-left:1px solid var(--line);padding-left:14px}
 .fsoc .so{border:1px solid var(--line);padding:9px 14px;color:var(--ink);font-weight:600;font-size:15px}
 .fh{width:100%;font-weight:800;color:var(--ink);font-size:17px}
 @media(max-width:820px){nav .socs{border:0;padding:0;gap:0}.so{padding:6px}.so svg{width:18px;height:18px}}
-@media(max-width:520px){nav .socs .so[data-net=Etsy],nav .socs .so[data-net=Facebook]{display:none}}
+@media(max-width:520px){nav .socs .so[data-net=Etsy]{display:none}}
 </style>
 <section class="final"><div class="w">
 <h2>Start the year with your numbers sorted</h2>
@@ -405,5 +405,21 @@ catch(err){m.innerHTML='Almost there: <a href="'+FORM+'viewform?usp=pp_url&'+dat
 </script>
 <script>document.querySelectorAll('.so').forEach(a=>a.addEventListener('click',()=>{try{gtag('event','click_social',{network:a.dataset.net})}catch(e){}}))</script>
 <script src="/js/exit.js" defer></script>
+<style>
+/* mobile tidy 29/12 */
+@media(max-width:700px){
+.top{position:static;font-size:14px}
+.top .w{gap:6px 10px;padding-top:7px;padding-bottom:7px}
+.top a{display:none}
+.cd span{min-width:38px;padding:1px 5px}
+.logo{font-size:21px}.logo img{width:36px;height:36px}
+nav{padding:12px 0}
+nav .l a.btn{white-space:nowrap;padding:0 14px;font-size:14px;min-height:40px}
+nav{display:grid;grid-template-columns:1fr auto;align-items:center;row-gap:6px}nav .l{display:contents}nav .l a.so{display:flex}nav .socs{grid-column:1/-1;justify-content:flex-start;margin-left:-6px}
+section{padding:56px 0}
+.snd{top:auto!important;bottom:12px;left:auto!important;right:12px;font-size:13px!important;min-height:36px!important;padding:0 12px!important}
+body{padding-bottom:84px}
+}
+</style>
 </body>
 </html>
