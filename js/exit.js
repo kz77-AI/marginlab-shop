@@ -11,10 +11,16 @@
   var q = new URLSearchParams(location.search), raw = (q.get('src') || q.get('utm_source') || '').toLowerCase();
   var src = ({ pinterest: 'Pinterest', tiktok: 'TikTok', instagram: 'Instagram', youtube: 'YouTube', etsy: 'Etsy' })[raw] || 'Other';
   var path = location.pathname;
-  var MONEY = /household|monthly-budget|debt-payoff|bill-tracker|savings|net-worth|meal-planner|home-maintenance|mortgage|wedding|budget-debt|resume|budget-calculator|debt-snowball/.test(path);
-  var DEAL = MONEY
+  var RESUME = /resume/.test(path);
+  var MONEY = !RESUME && /household|monthly-budget|debt-payoff|bill-tracker|savings|net-worth|meal-planner|home-maintenance|mortgage|wedding|budget-debt|budget-calculator|debt-snowball/.test(path);
+  var DEAL = RESUME
+    ? { u: 'https://marginlabtemplates.etsy.com/listing/4647332821?utm_source=site&utm_medium=exit_popup&utm_campaign=rk', t: 'The ATS Resume Kit is $4.49 right now' }
+    : MONEY
     ? { u: 'https://marginlabtemplates.etsy.com/listing/4647318545?utm_source=site&utm_medium=exit_popup&utm_campaign=hh', t: 'Household Money Autopilot is $4.99 right now' }
     : { u: 'https://marginlabtemplates.etsy.com/listing/4647595733?utm_source=site&utm_medium=exit_popup&utm_campaign=ea', t: 'Etsy Shop Profit Autopilot is $3.49 right now' };
+  var BFORM = 'https://docs.google.com/forms/d/e/1FAIpQLSei5IwCHjwm3t9szuOrxinJkNxVeI7zuRomvXzP2zhYngg8vw/';
+  var BOK = 'Yes, send me the free budget sheet and MarginLab emails. I can unsubscribe anytime.';
+  if (MONEY && src === 'Other' && /facebook|fb/.test(raw)) src = 'Facebook';
 
   var css = '#mlx{position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;padding:16px;background:#07041acc;backdrop-filter:blur(4px);opacity:0;transition:opacity .25s}' +
     '#mlx.on{opacity:1}#mlx .bx{position:relative;max-width:440px;width:100%;background:linear-gradient(160deg,#241a63,#120c3a);border:1px solid #ffd43b55;border-radius:22px;padding:28px 24px 22px;color:#f4f1ff;font:16px Inter,Arial,sans-serif;box-shadow:0 30px 80px #000a;text-align:center}' +
@@ -35,10 +41,13 @@
       '<button class="go" type="submit">Send me the free checklist</button><div class="msg" aria-live="polite"></div></form>';
     d.innerHTML = '<div class="bx" role="dialog" aria-modal="true" aria-labelledby="mlxh">' +
       '<button class="x" aria-label="Close">&times;</button><div class="gift" aria-hidden="true">&#127873;</div>' +
-      (MONEY
-        ? '<h2 id="mlxh">Before you go</h2><p>' + DEAL.t + ', 20% off until January 8. Paste your bank lines and your budget, bills and goals update by themselves.</p>' +
+      (RESUME
+        ? '<h2 id="mlxh">Before you go</h2><p>' + DEAL.t + ', 20% off until January 8. 3 ATS-friendly resumes, cover letters and a keyword match checker.</p>' +
           '<a class="go" style="display:block;line-height:50px;text-decoration:none" href="' + DEAL.u + '">See it on Etsy</a>' +
-          '<a class="alt" href="/tools/budget-calculator-50-30-20/">Or try our free 50/30/20 budget calculator &rarr;</a></div>'
+          '<a class="alt" href="/tools/resume-keyword-checker/">Or try our free resume keyword checker &rarr;</a></div>'
+        : MONEY
+        ? '<h2 id="mlxh">Wait, a free gift before you go</h2><p>A free 2027 monthly budget for Google Sheets, plus the 2027 Money Reset Checklist: 10 simple steps to a clear money plan. Sent to your inbox.</p>' +
+          form.replace('the free checklist and MarginLab', 'the free budget sheet and MarginLab').replace('Send me the free checklist', 'Send me the free budget') + '<a class="alt" href="' + DEAL.u + '">Or see Household Money Autopilot on Etsy &rarr;</a></div>'
         : '<h2 id="mlxh">Wait, take a free gift</h2><p>The free Profit Leak Checklist: 12 costs that quietly eat your margin on Etsy, Amazon, eBay and Shopify. Sent to your inbox.</p>' +
           form + '<a class="alt" href="' + DEAL.u + '">Or grab ' + DEAL.t.replace(' is ', ' for ').replace(' right now', '') + ' &rarr;</a></div>');
     document.body.appendChild(d);
@@ -55,9 +64,11 @@
       var m = d.querySelector('.msg'), fn = d.querySelector('#mlxn').value.trim(), em = d.querySelector('#mlxe').value.trim();
       if (!fn || !/^\S+@\S+\.\S+$/.test(em)) { m.textContent = 'Please enter your first name and a valid email.'; return; }
       if (!d.querySelector('#mlxc').checked) { m.textContent = 'Please tick the box so we can email you.'; return; }
-      var data = new URLSearchParams({ 'entry.1080674078': fn, 'entry.873552222': em, 'entry.706969077': OK, 'entry.2095920769': src });
+      var data = MONEY
+        ? new URLSearchParams({ 'entry.1903125516': fn, 'entry.356786174': em, 'entry.939214779': BOK, 'entry.954819291': src })
+        : new URLSearchParams({ 'entry.1080674078': fn, 'entry.873552222': em, 'entry.706969077': OK, 'entry.2095920769': src });
       m.textContent = 'Sending...';
-      fetch(FORM + 'formResponse', { method: 'POST', mode: 'no-cors', body: data }).then(function () {
+      fetch((MONEY ? BFORM : FORM) + 'formResponse', { method: 'POST', mode: 'no-cors', body: data }).then(function () {
         set('ml_signed', '1'); m.textContent = 'Done! Check your inbox in a minute.';
         try { gtag('event', 'generate_lead', { source: src, method: 'exit_popup' }); } catch (x) {}
         setTimeout(close, 2200);
