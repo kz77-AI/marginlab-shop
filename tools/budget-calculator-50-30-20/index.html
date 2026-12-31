@@ -162,6 +162,24 @@ nav .socs{border-left:1px solid var(--line);padding-left:14px}
 </div>
 <p class="note">Use take-home pay, after taxes and payroll deductions.</p></div>
 </div></section>
+<section id="gift" style="padding:8px 0 30px"><div class="w" style="display:block;max-width:860px">
+<div style="background:linear-gradient(160deg,#241a63,#120c3a);border:1px solid #ffd43b55;border-radius:22px;padding:26px 24px;text-align:center">
+<div style="font-size:34px" aria-hidden="true">&#127873;</div>
+<h2 style="margin:6px 0 8px;font-size:26px;line-height:1.2">Free: a 2027 monthly budget + the Money Reset Checklist</h2>
+<p style="margin:0 auto 16px;max-width:560px;color:var(--mut);line-height:1.5">A one-page monthly budget for Google Sheets and 10 simple steps to start the year with a clear money plan. Sent to your inbox.</p>
+<form id="gf" novalidate style="max-width:440px;margin:0 auto">
+<input id="gfn" type="text" placeholder="First name" autocomplete="given-name" style="width:100%;min-height:48px;border-radius:12px;border:1px solid #ffffff33;background:#0b0826;color:#fff;padding:0 14px;font:16px Inter,Arial,sans-serif;margin:0 0 10px;box-sizing:border-box">
+<input id="gfe" type="email" placeholder="Email" autocomplete="email" style="width:100%;min-height:48px;border-radius:12px;border:1px solid #ffffff33;background:#0b0826;color:#fff;padding:0 14px;font:16px Inter,Arial,sans-serif;margin:0 0 10px;box-sizing:border-box">
+<label style="display:flex;gap:8px;text-align:left;font-size:13px;color:var(--mut);margin:2px 0 12px;align-items:flex-start"><input id="gfc" type="checkbox"> Yes, send me the free budget sheet and MarginLab emails. I can unsubscribe anytime.</label>
+<button type="submit" style="width:100%;min-height:50px;border:0;border-radius:14px;background:#ffd43b;color:#1a1240;font-weight:900;font-size:17px;cursor:pointer">Send me the free budget</button>
+<div id="gfm" aria-live="polite" style="min-height:20px;font-size:14px;margin-top:8px;color:#ffd43b"></div></form></div></div></section>
+<script>(function(){var f=document.getElementById('gf');if(!f)return;var q=new URLSearchParams(location.search),raw=(q.get('src')||q.get('utm_source')||'').toLowerCase();
+var src=({pinterest:'Pinterest',tiktok:'TikTok',instagram:'Instagram',youtube:'YouTube',etsy:'Etsy',facebook:'Facebook',fb:'Facebook'})[raw]||'Other';
+f.addEventListener('submit',function(e){e.preventDefault();var m=document.getElementById('gfm'),fn=document.getElementById('gfn').value.trim(),em=document.getElementById('gfe').value.trim();
+if(!fn||!/^\S+@\S+\.\S+$/.test(em)){m.textContent='Please enter your first name and a valid email.';return}
+if(!document.getElementById('gfc').checked){m.textContent='Please tick the box so we can email you.';return}
+var d=new URLSearchParams({'entry.1903125516':fn,'entry.356786174':em,'entry.939214779':'Yes, send me the free budget sheet and MarginLab emails. I can unsubscribe anytime.','entry.954819291':src});
+m.textContent='Sending...';fetch('https://docs.google.com/forms/d/e/1FAIpQLSei5IwCHjwm3t9szuOrxinJkNxVeI7zuRomvXzP2zhYngg8vw/formResponse',{method:'POST',mode:'no-cors',body:d}).then(function(){try{localStorage.setItem('ml_signed','1')}catch(x){}f.reset();m.textContent='Done! Check your inbox in a minute (and the Promotions tab).';try{gtag('event','generate_lead',{source:src,method:'tool_box'})}catch(x){}}).catch(function(){m.textContent='Something went wrong. Please try again.'})})})();</script>
 <section class="det"><div class="w" style="display:block;max-width:860px">
 <div class="txt"><h2>Watch: how it works</h2><div style="position:relative;aspect-ratio:16/9;border-radius:18px;overflow:hidden;border:1px solid var(--line);margin-bottom:10px"><iframe src="https://www.youtube-nocookie.com/embed/cIWYUutE6rQ" title="50/30/20 Budget Rule Explained (Free 50/30/20 Calculator)" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe></div><p style="color:var(--mut);font-size:14px">AI narration. Sample numbers shown.</p>
 <h2>What is the 50/30/20 rule?</h2>
